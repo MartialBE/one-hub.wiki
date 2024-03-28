@@ -81,30 +81,28 @@ docker-compose ps
    git clone https://github.com/MartialBE/one-api.git
    ```
 
-2. **构建前端**：进入前端代码目录，安装依赖并构建：
+2. **构建**：进入代码目录，构建：
 
    ```shell
-   cd one-api/web
-   npm install
-   npm run build
+   cd one-api
+   make
    ```
 
-3. **构建后端**：返回到项目根目录，下载 Go 依赖并构建：
-
-   ```shell
-   cd ..
-   go mod download
-   go build -ldflags "-s -w" -o one-api
-   ```
-
-4. **运行应用**：为构建的应用添加执行权限，并运行：
+3. **运行应用**：为构建的应用添加执行权限，并运行：
 
    ```shell
    chmod u+x one-api
    ./one-api --port 3000 --log-dir ./logs
    ```
 
-5. **访问应用**：在浏览器中访问 [http://localhost:3000/](http://localhost:3000/) 并登录。初始账号用户名为 `root`，密码为 `123456`。
+4. **访问应用**：在浏览器中访问 [http://localhost:3000/](http://localhost:3000/) 并登录。初始账号用户名为 `root`，密码为 `123456`。
+
+5. **重新编译**：如果需要重新编译，可以使用以下命令：
+
+   ```shell
+   make clean
+   make
+   ```
 
 请确保在执行以上步骤时，你的环境已经安装了必要的工具，如 Git、Node.js、npm 和 Go。
 

@@ -4,6 +4,10 @@
 
 ## 请我喝杯咖啡
 
-您可以通过扫描下面的二维码来赞助我：
+您可以通过扫描下面的二维码来请我喝杯咖啡：
 
-![收款二维码](https://cdn.xiao5.info/uPic/202401261742485.JPG)
+<p align="center">
+   <picture>
+   <img height="400" src="https://cdn.xiao5.info/uPic/202401261742485.JPG">
+   </picture>
+</p>
