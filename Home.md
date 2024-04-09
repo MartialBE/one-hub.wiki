@@ -53,3 +53,4 @@ _本项目是基于[one-api](https://github.com/songquanpeng/one-api)二次开�
 - 支持模型按次收费
 - 支持模型通配符
 - 支持使用配置文件启动程序
+- 支持消息通知

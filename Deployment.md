@@ -57,13 +57,27 @@ docker run -d -p 3000:3000 \
 
 以下是使用 Docker Compose 进行部署的步骤：
 
-1. 首先，我们将使用 MySQL 数据库。数据将被存储在 `./data/mysql` 文件夹内。你可以通过运行以下命令来启动服务：
+1. 请在你本机创建一个目录用于存放数据，例如`/home/ubuntu/data/one-api`, 注意：以下操作都是基于你处于`/home/ubuntu/data/one-api`目录下进行的。如果你的目录不是`/home/ubuntu/data/one-api`，请自行进入到你的目录。
+
+2. 在你的本地目录下创建 `./data/mysql` 文件 和 `./data/one-api` 文件, 也在你本地目录下执行以下命令：
+
+```shell
+mkdir -p ./data/mysql
+mkdir -p ./data/one-api
+```
+
+3. 下载 [docker-compose.yml](https://raw.githubusercontent.com/MartialBE/one-api/main/docker-compose.yml) 文件到你的本地目录 (上面的列子是：`/home/ubuntu/data/one-api`)。
+
+4. 修改 `docker-compose.yml` 文件，将你需要的环境变量填入。
+   如果你想使用配置文件，可以下载[配置文件](https://raw.githubusercontent.com/MartialBE/one-api/main/config.example.yaml)，并重命名为`config.yaml` 放入 `./data/one-api` 目录中。
+
+5. 启动服务
 
 ```shell
 docker-compose up -d
 ```
 
-2. 启动服务后，你可以通过运行以下命令来查看部署状态：
+6. 启动服务后，你可以通过运行以下命令来查看部署状态：
 
 ```shell
 docker-compose ps
@@ -104,7 +118,7 @@ docker-compose ps
    make
    ```
 
-请确保在执行以上步骤时，你的环境已经安装了必要的工具，如 Git、Node.js、npm 和 Go。
+请确保在执行以上步骤时，你的环境已经安装了必要的工具，如 Git、Node.js、yarn 和 Go。
 
 ### 多机部署
 

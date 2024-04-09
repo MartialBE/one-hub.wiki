@@ -5,6 +5,8 @@
 - [首页](Home)
 - [部署](Deployment)
 - [环境变量](Environment)
+- [消息通知配置](Notify)
+- [命令行参数](Cli)
 - [使用方法](Usage)
 - [常见问题](FAQ)
 
