@@ -4,7 +4,7 @@
 
 - [首页](Home)
 - [部署](Deployment)
-- [使用 Docker 自动更新](Automatically_Update_with_Docker)
+- [Docker 自动更新容器](Automatically_Update_with_Docker)
 - [环境变量](Environment)
 - [消息通知配置](Notify)
 - [命令行参数](Cli)
