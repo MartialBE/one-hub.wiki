@@ -1,1 +1,0 @@
-Automatically Update with Docker Compose
