@@ -1,5 +1,8 @@
 ## 部署
 
+`USER_TOKEN_SECRET` 必填，否则无法启动。
+`SESSION_SECRET` 推荐填写，否则每次重启后已登录用户的 cookie 将失效。
+
 ### Docker 部署
 
 以下是使用 Docker 进行部署的命令：
@@ -11,6 +14,8 @@ docker run -d -p 3000:3000 \
   --name one-api \
   --restart always \
   -e TZ=Asia/Shanghai \
+  -e USER_TOKEN_SECRET="user_token_secret" \
+  -e SESSION_SECRET="session_secret" \
   -v /home/ubuntu/data/one-api:/data \
   ghcr.io/martialbe/one-api
 ```
@@ -24,6 +29,8 @@ docker run -d -p 3000:3000 \
   --name one-api \
   --restart always \
   -e TZ=Asia/Shanghai \
+  -e USER_TOKEN_SECRET="user_token_secret" \
+  -e SESSION_SECRET="session_secret" \
   -e SQL_DSN="root:123456@tcp(localhost:3306)/oneapi" \
   -v /home/ubuntu/data/one-api:/data \
   ghcr.io/martialbe/one-api
@@ -37,6 +44,8 @@ docker run -d -p 3000:3000 \
   --name one-api \
   --restart always \
   -e TZ=Asia/Shanghai \
+  -e USER_TOKEN_SECRET="user_token_secret" \
+  -e SESSION_SECRET="session_secret" \
   -e SQL_DSN="postgres://postgres:123456@localhost:5432/oneapi" \
   -v /home/ubuntu/data/one-api:/data \
   ghcr.io/martialbe/one-api
